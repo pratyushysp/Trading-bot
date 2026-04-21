@@ -1,0 +1,50 @@
+2026-04-21T05:45:24 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stopPrice=None
+2026-04-21T05:45:24 | DEBUG    | trading_bot.client | HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={'orderId': 111111111, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'executedQty': '0.001', 'avgPrice': '83450.20', 'price': '0', 'status': 'FILLED'}
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Order placed | orderId=111111111 status=FILLED
+2026-04-21T05:45:24 | DEBUG    | trading_bot.orders | Full response: {
+  "orderId": 111111111,
+  "symbol": "BTCUSDT",
+  "side": "BUY",
+  "type": "MARKET",
+  "origQty": "0.001",
+  "executedQty": "0.001",
+  "avgPrice": "83450.20",
+  "price": "0",
+  "status": "FILLED"
+}
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Placing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=90000.00 stopPrice=None
+2026-04-21T05:45:24 | DEBUG    | trading_bot.client | HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={'orderId': 222222222, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.001', 'executedQty': '0', 'avgPrice': '0', 'price': '90000.00', 'status': 'NEW'}
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Order placed | orderId=222222222 status=NEW
+2026-04-21T05:45:24 | DEBUG    | trading_bot.orders | Full response: {
+  "orderId": 222222222,
+  "symbol": "BTCUSDT",
+  "side": "SELL",
+  "type": "LIMIT",
+  "origQty": "0.001",
+  "executedQty": "0",
+  "avgPrice": "0",
+  "price": "90000.00",
+  "status": "NEW"
+}
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Placing order | symbol=ETHUSDT side=BUY type=STOP_MARKET qty=0.010 price=None stopPrice=2200.00
+2026-04-21T05:45:24 | DEBUG    | trading_bot.client | HTTP 200 | url=https://testnet.binancefuture.com/fapi/v1/order | body={'orderId': 333333333, 'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'origQty': '0.010', 'executedQty': '0', 'avgPrice': '0', 'price': '0', 'stopPrice': '2200.00', 'status': 'NEW'}
+2026-04-21T05:45:24 | INFO     | trading_bot.client | Order placed | orderId=333333333 status=NEW
+2026-04-21T05:45:24 | DEBUG    | trading_bot.orders | Full response: {
+  "orderId": 333333333,
+  "symbol": "ETHUSDT",
+  "side": "BUY",
+  "type": "STOP_MARKET",
+  "origQty": "0.010",
+  "executedQty": "0",
+  "avgPrice": "0",
+  "price": "0",
+  "stopPrice": "2200.00",
+  "status": "NEW"
+}
+2026-04-21T05:46:32 | DEBUG    | trading_bot.cli | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'dry_run': True, 'func': <function cmd_place at 0x7ef2d3a15620>}
+2026-04-21T05:46:32 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-21T05:46:32 | INFO     | trading_bot.orders | Dry-run mode — order not sent to exchange.
+2026-04-21T05:46:35 | DEBUG    | trading_bot.cli | CLI args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'qty': '0.001', 'price': None, 'stop_price': None, 'tif': 'GTC', 'dry_run': False, 'func': <function cmd_place at 0x7ee4e0345620>}
+2026-04-21T05:46:35 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-21T05:46:35 | ERROR    | trading_bot.orders | Validation error: Price is required for LIMIT orders.
